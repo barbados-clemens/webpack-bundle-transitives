@@ -77,6 +77,18 @@ importers:
 
   apps/node-app: {}
 
+  packages/internal-lib:
+    dependencies:
+      tslib:
+        specifier: ^2.3.0
+        version: 2.8.1
+
+  packages/sdk:
+    dependencies:
+      tslib:
+        specifier: ^2.3.0
+        version: 2.8.1
+
 packages:
 
   '@babel/code-frame@7.27.1':

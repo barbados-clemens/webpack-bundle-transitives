@@ -5,6 +5,12 @@
   "references": [
     {
       "path": "./apps/node-app"
+    },
+    {
+      "path": "./packages/sdk"
+    },
+    {
+      "path": "./packages/internal-lib"
     }
   ]
 }
