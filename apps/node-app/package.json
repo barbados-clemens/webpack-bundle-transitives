@@ -61,6 +61,8 @@
     }
   },
   "dependencies": {
-    "@new-webpack-bundling/sdk": "workspace:*"
+    "@new-webpack-bundling/sdk": "workspace:*",
+    "tslib": "^2.3.0",
+    "typescript": "^5.0.0"
   }
 }
