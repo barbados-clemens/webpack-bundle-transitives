@@ -4,6 +4,9 @@
   "include": [],
   "references": [
     {
+      "path": "../internal-lib"
+    },
+    {
       "path": "./tsconfig.lib.json"
     }
   ]

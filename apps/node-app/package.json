@@ -60,5 +60,7 @@
       }
     }
   },
-  "dependencies": {}
+  "dependencies": {
+    "@new-webpack-bundling/sdk": "workspace:*"
+  }
 }
